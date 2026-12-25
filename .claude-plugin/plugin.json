@@ -1,8 +1,8 @@
 {
   "name": "syro",
   "displayName": "Syro",
-  "version": "0.2.1",
-  "description": "Work with your Syro website, online store, courses, memberships, bookings, orders, and Studio files, with every edit saved as a draft on a branch for your review.",
+  "version": "0.2.2",
+  "description": "Build and run an entire online business with Claude. Create sites, launch offers, design digital products, and manage operations on real branches you review before going live.",
   "author": {
     "name": "Syro",
     "email": "support@syro.ai",
@@ -18,11 +18,11 @@
   "license": "MIT",
   "keywords": [
     "syro",
+    "business-builder",
     "ecommerce",
     "website",
     "courses",
     "memberships",
-    "bookings",
     "studio",
     "draft-branches"
   ]

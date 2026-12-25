@@ -1,9 +1,11 @@
 # Syro
 
-Syro brings your website, online store, courses, memberships, email, and creative Studio into one workspace.
+Build and run your entire online business alongside Claude, from one workspace on your own domain.
 
-## Capabilities
+Most online businesses are duct-taped across a site builder, checkout, course host, email tool, and design apps. Syro puts the whole business in one place, built from the ground up so AI agents can actually operate it with you.
 
-- **Review your storefront and catalog:** Read site pages, physical and digital products, options, collections, subscriptions, bookings, courses, members, orders, coupons, gift cards, store credit, email automations, Studio projects, and store analytics.
-- **Draft edits on a branch:** Propose website copy, product descriptions, collections, or spreadsheet updates on a named Draft Branch so you can inspect every diff and approve changes inside Syro before publishing.
-- **Owner-controlled boundaries:** Live publishing, payouts, billing updates, and account changes stay under the owner's direct control inside Syro.
+## What You Can Build and Run
+
+- **Launch and grow faster:** Turn ideas into a live website, storefront, paid offers, and digital products in Studio without jumping between ten tools.
+- **Operate like a software team:** Software engineers review diffs on branches before shipping. Syro brings that workflow to your business: Claude builds and refines your pages, offers, content, and operations on a dedicated branch, and you preview the exact diff before merging live.
+- **Stay in command of what matters:** Live publishing, payouts, billing, and account control stay firmly in the owner's hands inside Syro.
