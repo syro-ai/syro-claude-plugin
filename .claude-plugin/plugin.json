@@ -1,15 +1,18 @@
 {
   "name": "syro",
   "displayName": "Syro",
-  "version": "0.2.0",
-  "description": "Connect Claude to your Syro business over OAuth to inspect your website, store, courses, memberships, bookings, orders, and Studio files, and draft updates on a branch for your review.",
+  "version": "0.2.1",
+  "description": "Work with your Syro website, online store, courses, memberships, bookings, orders, and Studio files, with every edit saved as a draft on a branch for your review.",
   "author": {
     "name": "Syro",
     "email": "support@syro.ai",
     "url": "https://syro.ai"
   },
   "homepage": "https://syro.ai/mcp/claude",
+  "documentationUrl": "https://syro.ai/mcp/claude",
+  "supportUrl": "https://syro.ai/support",
   "privacyPolicyUrl": "https://syro.ai/privacy",
+  "termsOfServiceUrl": "https://syro.ai/terms",
   "icon": "./.claude-plugin/icon.png",
   "repository": "https://github.com/syro-ai/syro-claude-plugin",
   "license": "MIT",
